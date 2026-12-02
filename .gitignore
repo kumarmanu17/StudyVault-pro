@@ -1,0 +1,7 @@
+# Compiled Java bytecode
+*.class
+
+# Partial/temporary download files
+*.part
+*.part.meta
+*.tmp

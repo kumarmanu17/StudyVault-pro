@@ -1,0 +1,7 @@
+StudyVault Pro - Computer Networks Notes
+========================================
+Unit 1: Transport Layer & Socket Programming
+- TCP (Transmission Control Protocol) is connection-oriented and reliable.
+- Three-way handshake: SYN -> SYN-ACK -> ACK.
+- ServerSocket listens on a port and accepts incoming client connections.
+- Socket represents an endpoint for two-way communication between client and server.

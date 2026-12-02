@@ -1,0 +1,6 @@
+StudyVault Pro - Question Bank
+================================
+Q1. Differentiate between TCP and UDP protocols.
+Q2. Explain the role of ServerSocket and Socket in Java.
+Q3. How does TCP ensure reliable, ordered byte-stream delivery?
+Q4. What is path traversal and how can a file server prevent it?
